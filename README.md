@@ -165,7 +165,7 @@ The monitoring and recovery scripts require appropriate system permissions and s
 
 ## Author
 
-**Vyankatesh Jahagirdar**
+**Omkar Sutrave**
 
 GitHub: https://github.com/omkar47code
 
