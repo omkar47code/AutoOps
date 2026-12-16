@@ -1,0 +1,18 @@
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Runtime logs
+logs/
+*.log
+*.log.*
+*.gz
+
+# Environment variables and secrets
+.env
+
+# Temporary files
+*.tmp
